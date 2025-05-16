@@ -11,7 +11,7 @@
 When I'm not crunching numbers, you can find me:  
 🎮 Gaming | 📖 Reading | ⚔️ Exploring Fantasy Worlds | 🏋️‍♂️ Enjoying Sports  
 
-## 💻 Tech Stack 
+## 💻 Tech Stack and Abilities
 
 🐍 Python | 💾 SQL | 📊 Power BI | 🔍 Data Analysis | 🏗 Data Engineering | 🤖 Machine Learning | 🐳 Docker   
 
