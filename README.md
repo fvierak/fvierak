@@ -110,7 +110,7 @@ An exploratory analysis of Argentina's telecommunications market, focusing on tr
 
 ## Beyond the terminal
 
-Gaming, reading, fantasy worlds, and sports.
+Writing, reading, nature, and sports.
 
 ## Connect
 
